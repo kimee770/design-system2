@@ -1,0 +1,76 @@
+.typeset-docs {
+  --typeset-font-body: var(--font-sans);
+  --typeset-font-heading: var(--font-sans);
+  --typeset-font-mono: var(--font-mono);
+  --typeset-size: 15px;
+  --typeset-leading: 1.75;
+  --typeset-flow: 1.25em;
+}
+
+.typeset {
+  color: var(--foreground);
+  font-family: var(--typeset-font-body, var(--font-sans));
+  font-size: var(--typeset-size, 1rem);
+  line-height: var(--typeset-leading, 1.6);
+}
+
+.typeset > * + * {
+  margin-top: var(--typeset-flow, 1em);
+}
+
+.typeset :where(h1, h2, h3, h4) {
+  color: var(--foreground);
+  font-family: var(--typeset-font-heading, var(--font-sans));
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.typeset h1 {
+  font-size: 2rem;
+}
+
+.typeset h2 {
+  font-size: 1.5rem;
+}
+
+.typeset h3 {
+  font-size: 1.25rem;
+}
+
+.typeset :where(ul, ol) {
+  padding-left: 1.5em;
+}
+
+.typeset ul {
+  list-style: disc;
+}
+
+.typeset ol {
+  list-style: decimal;
+}
+
+.typeset a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.typeset code {
+  border-radius: calc(var(--radius) / 2);
+  background: var(--muted);
+  padding: 0.15em 0.35em;
+  font-family: var(--typeset-font-mono, var(--font-mono));
+  font-size: 0.9em;
+}
+
+.typeset pre {
+  overflow-x: auto;
+  border-radius: var(--radius);
+  background: var(--muted);
+  padding: 1em;
+}
+
+.typeset pre code {
+  padding: 0;
+  background: transparent;
+}
